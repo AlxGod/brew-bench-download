@@ -12,4 +12,6 @@ The first time it opens, the app downloads its card library. After that it works
 
 When a newer version is out, an **Update** button appears at the top of the app. Updating keeps your folder, decks and settings.
 
+Decks are saved in your Documents folder. To use another folder, open Settings and press **Change folder**.
+
 Card data and pictures come from Scryfall. Combos come from Commander Spellbook. Brew Bench is unofficial Fan Content permitted under the Fan Content Policy. Not approved or endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.
